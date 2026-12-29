@@ -48,7 +48,7 @@ integrations:
   #github:
   #  - host: github.com
   #    apps:
-  #      - $include: github-app-backstage-devportal-gap-credentials.yaml
+  #      - $include: github-app-credentials.yaml
     ### Example for how to add your GitHub Enterprise instance using the API:
     # - host: ghe.example.net
     #   apiBaseUrl: https://ghe.example.net/api/v3
@@ -76,7 +76,7 @@ proxy:
         Content-Type: application/json
       
     # '/kong-manager/api':
-    #   target: https://api.manager.apr.vee.codes
+    #   target: https://kong-manager.example.com
     #   credentials: require
     #   allowedHeaders: ['Authorization']
     #   headers: 
@@ -84,7 +84,7 @@ proxy:
     #     content-type: application/json
 
     # '/kong-other-manager/api': #should be used as a annotation
-    #   target: https://api.manager.apr.vee.codes
+    #   target: https://kong-manager.example.com
     #   credentials: require
     #   allowedHeaders: ['Authorization']
     #   headers: 

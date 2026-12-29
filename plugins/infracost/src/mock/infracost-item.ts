@@ -1,10 +1,10 @@
 export const projectMock = {
-  id: '41ea33a4-a357-41cb-b31f-0bcbb03c55c4',
-  name: 'ec2-cluster-apr',
+  id: '00000000-0000-4000-8000-000000000001',
+  name: 'ec2-cluster-example',
   currency: 'USD',
   projects: [
     {
-      name: 'veecode-platform/ec2-cluster-apr',
+      name: 'mock-org/ec2-cluster-example',
       metadata: {
         path: '.',
         type: 'terraform_dir',
@@ -30,7 +30,7 @@ export const projectMock = {
           {
             name: 'aws_instance.platform_ec2',
             resourceType: 'aws_instance',
-            tags: { Name: 'ec2-cluster-apr', Template: 'Platform_Ec2' },
+            tags: { Name: 'ec2-cluster-example', Template: 'Platform_Ec2' },
             metadata: {
               calls: [
                 {
@@ -130,7 +130,7 @@ export const projectMock = {
           {
             name: 'aws_instance.platform_ec2',
             resourceType: 'aws_instance',
-            tags: { Name: 'ec2-cluster-apr', Template: 'Platform_Ec2' },
+            tags: { Name: 'ec2-cluster-example', Template: 'Platform_Ec2' },
             metadata: {
               calls: [
                 {

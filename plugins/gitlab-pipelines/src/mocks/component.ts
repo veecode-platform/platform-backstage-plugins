@@ -5,7 +5,7 @@ export const entityMock = {
       name: 'teste-lambda',
       description: 'teste',
       annotations: {
-        'gitlab.com/project-slug': 'ValberJunior/teste-lambda',
+        'gitlab.com/project-slug': 'mock-org/mock-repo',
         'backstage.io/techdocs-ref': 'dir:.',
         'aws.com/lambda-function-name': 'teste-lambda-start',
         'aws.com/lambda-region': 'us-east-1',
@@ -14,7 +14,7 @@ export const entityMock = {
     spec: {
       type: 'service',
       lifecycle: 'experimental',
-      owner: 'vjunior',
+      owner: 'alice',
     },
   };
   
