@@ -23,7 +23,7 @@ export const entityMock = {
         },
       ],
       annotations: {
-        'github.com/project-slug': 'ValberJunior/LoginNextJS',
+        'github.com/project-slug': 'mock-org/mock-repo',
         'backstage.io/techdocs-ref': 'dir:.',
         'kong-manager/service-name': 'LoginNextJS',
         'kong-manager/workspace':'default',
